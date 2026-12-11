@@ -82,26 +82,36 @@
   }
 
   .volver {
-    margin-top: 2%;
-    width: 20%;
-  }
+  display: flex;
+  justify-content: center;
+  width: 20%;
+  margin-top: 2%;
+}
 
-  .btnVolver {
-    background-color: rgb(248, 50, 50);
-    color: white;
-    border: solid 2px white;
-    width: 60%;
-    height: 40px;
-    border-radius: 30px;
-    font-size: 1.3em;
-  }
+.btnVolver {
+  width: 80%;
+  min-height: 45px;
+  padding: 8px 15px;
 
-  .btnVolver:hover {
-    cursor: pointer;
-    transform: scale(1.1);
-    transition: 1s ease;
-    background-color: rgb(131, 17, 17);
-  }
+  background: linear-gradient(135deg, #f83232, #a91616);
+  color: white;
+
+  border: 2px solid white;
+  border-radius: 30px;
+
+  font-size: 1.2em;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.btnVolver:hover {
+  background: linear-gradient(135deg, #b51c1c, #801111);
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 6px 15px rgba(248, 50, 50, 0.3);
+}
 
   .color-barcelona {
     background: linear-gradient(to right, #002D62 50%, #A50044 50%);

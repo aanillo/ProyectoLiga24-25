@@ -1,232 +1,433 @@
+* {
+  box-sizing: border-box;
+}
+
 .club {
-    margin-top: 4%;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 2em;
+  margin: 0 auto;
+  padding: 45px 20px;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 35px;
+}
+
+
+.title {
+  background: linear-gradient(135deg, #f83232, #b91c1c);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  color: white;
+
+  width: 50%;
+  min-height: 65px;
+  margin-bottom: 5px;
+  padding: 12px 20px;
+
+  border-radius: 35px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: 0 5px 15px rgba(248, 50, 50, 0.25);
+}
+
+
+
+.club-main {
+  width: 95%;
+  max-width: 1400px;
+  padding: 25px;
+
+  background: transparent;
+}
+
+
+
+.club-title {
+  width: 90%;
+  min-height: 90px;
+  margin: 0 auto 30px;
+  padding: 15px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #243563, #111e40);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.25);
+}
+
+.club-main h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: white;
+}
+
+
+
+.datos-club {
+  display: grid;
+  grid-template-columns: minmax(250px, 1fr) 2fr;
+
+  width: 90%;
+  margin: 0 auto;
+
+  gap: 20px;
+  align-items: stretch;
+}
+
+
+
+.imagen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 25px;
+
+  background: linear-gradient(145deg, #111e40, #0a1229);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.25);
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.imagen:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+.imagen img {
+  width: 100%;
+  max-width: 300px;
+  height: 300px;
+
+  padding: 10px;
+  object-fit: contain;
+
+  transition: transform 0.3s ease;
+}
+
+.imagen:hover img {
+  transform: scale(1.05);
+}
+
+
+
+.datos {
+  width: 100%;
+  padding: 25px;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+
+  justify-content: center;
+  align-items: stretch;
+
+  background: linear-gradient(145deg, #111e40, #0a1229);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.25);
+}
+
+.dato {
+  min-height: 130px;
+  padding: 20px 12px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+
+  background: linear-gradient(145deg, #19294d, #0d1934);
+
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+
+  font-size: 1.15em;
+
+  transition: transform 0.3s ease,
+              background 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.dato:hover {
+  transform: translateY(-5px);
+
+  background: linear-gradient(145deg, #243563, #142344);
+
+  border-color: rgba(248, 50, 50, 0.8);
+
+  box-shadow: 0 7px 15px rgba(0, 0, 0, 0.25);
+}
+
+.dato-title {
+  color: #ffcc80;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.95em;
+}
+
+
+
+
+.info-plantilla {
+  width: 90%;
+  margin: 30px auto 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.info-plantilla p {
+  flex: 1;
+  text-align: left;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.btnPlantilla {
+  width: 280px;
+  min-width: 280px;
+  min-height: 48px;
+  padding: 10px 20px;
+
+  background: linear-gradient(135deg, #30477f, #1b2b50);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 30px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+.btnPlantilla:hover {
+  background: linear-gradient(135deg, #f83232, #b91c1c);
+  transform: scale(1.05);
+
+  box-shadow: 0 5px 15px rgba(248, 50, 50, 0.25);
+}
+
+
+
+.volver {
+  width: 25%;
+  margin: 10px auto 20px;
+
+  display: flex;
+  justify-content: center;
+}
+
+.btnVolver {
+  width: 65%;
+  min-width: 150px;
+  min-height: 45px;
+
+  background: linear-gradient(135deg, #f83232, #b91c1c);
+
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  box-shadow: 0 5px 15px rgba(248, 50, 50, 0.2);
+
+  transition: all 0.3s ease;
+}
+
+.btnVolver:hover {
+  background: linear-gradient(135deg, #b91c1c, #831111);
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 18px rgba(248, 50, 50, 0.3);
+}
+
+
+
+@media (max-width: 1024px) {
+
+  .club {
+    padding: 35px 15px;
   }
-  
+
   .title {
-    background-color: rgb(248, 50, 50);
-    border: 2px solid white;
-    color: white;
-    width: 50%;
-    height: 50px;
-    margin-bottom: 20px;
-    border-radius: 30px;
-    padding: 10px 0;
-    text-align: center;
-    justify-content: center;
-    align-items: center;
-    display: flex;
+    width: 75%;
   }
 
   .club-main {
-    background-color: transparent;
-    width: 90%;
-    padding: 20px;
+    width: 100%;
+    padding: 15px;
   }
 
   .club-title {
-    border: solid 2px white;
-    background-color: #243563;
-    width: 90%;
-    margin: 0 auto;
-  }
-
-  .club-main h2 {
-    margin-bottom: 3%;
-    font-size: 3em;
+    width: 95%;
+    min-height: 85px;
   }
 
   .datos-club {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    width: 90%;
-    margin: 0 auto;
+    width: 95%;
+    grid-template-columns: 1fr;
+    gap: 20px;
   }
 
   .imagen {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin: 0;
     padding: 20px;
-    background-color: #0a0f1c;
-    box-shadow: 
-    0 0 10px rgba(0, 0, 0, 0.1), 
-    0 0 10px rgba(0, 0, 0, 0.1);
   }
 
   .imagen img {
-    width: 300px;
-    height: 300px;
-    padding: 10px;
-    object-fit: contain;
+    height: 250px;
   }
 
   .datos {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1em;
-    font-size: 1.4em;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-    background-color: #0a0f1c;
-    box-sizing: border-box; 
-    box-shadow: 
-    0 0 10px rgba(0, 0, 0, 0.1), 
-    0 0 10px rgba(0, 0, 0, 0.1);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
   }
 
   .dato {
-    display: flex;
-    flex-direction: column;
-    padding: 5px;
-    background-color: #0a1229;
+    min-height: 120px;
+    font-size: 1.05em;
   }
 
-  .dato:hover {
-    border: solid 2px white;
-  }
-
-  .dato-title {
-    text-decoration: underline;
-  }
-
-  .btnPlantilla {
-    width: 70%;
-    margin: 0 auto;
-    background-color: #243563;
-    color: white;
-    border-radius: 30px;
-    height: 40px;
-    font-size: 1em;
-  }
-
-  .btnPlantilla:hover {
-    cursor: pointer;
-    background-color: #192136;
-    transform: scale(1.2);
-    transition: 2s ease;
+  .info-plantilla {
+    width: 100%;
+    margin: 25px auto;
   }
 
   .volver {
-    margin-top: 2%;
-    width: 20%;
+    width: 50%;
+  }
+}
+
+
+
+@media (max-width: 600px) {
+
+  .club {
+    padding: 30px 10px;
+    gap: 25px;
+  }
+
+  .title {
+    width: 95%;
+    min-height: 55px;
+  }
+
+  .club-main {
+    padding: 5px;
+  }
+
+  .club-title {
+    width: 100%;
+    min-height: 75px;
+    padding: 12px;
+    margin-bottom: 20px;
+  }
+
+  .club-main h2 {
+    font-size: 1.8rem;
+  }
+
+  .datos-club {
+    width: 100%;
+    gap: 15px;
+  }
+
+  .imagen {
+    padding: 15px;
+  }
+
+  .imagen img {
+    width: 100%;
+    max-width: 220px;
+    height: 220px;
+  }
+
+  .datos {
+    padding: 15px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .dato {
+    width: 100%;
+    min-height: 110px;
+    padding: 15px 8px;
+    font-size: 0.95em;
+  }
+
+  .dato-title {
+    font-size: 0.9em;
+  }
+
+   .info-plantilla {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    margin-left: 50%
+  }
+
+  .info-plantilla p {
+    text-align: center;
+  }
+
+  .btnPlantilla {
+    width: 85%;
+    min-width: unset;
+  }
+
+  .volver {
+    width: 80%;
   }
 
   .btnVolver {
-    background-color: rgb(248, 50, 50);
-    color: white;
-    border: solid 2px white;
-    width: 60%;
-    height: 40px;
-    border-radius: 30px;
-    font-size: 1.3em;
+    width: 75%;
+    font-size: 1rem;
+  }
+}
+
+
+
+@media (max-width: 380px) {
+
+  .datos {
+    grid-template-columns: 1fr;
   }
 
-  .btnVolver:hover {
-    cursor: pointer;
-    transform: scale(1.1);
-    transition: 1s ease;
-    background-color: rgb(131, 17, 17);
+  .dato {
+    min-height: 90px;
   }
 
-  @media(max-width: 1024px) {
-
-    .club {
-      width: 100%;
-      margin: 0 auto;
-    }
-  
-    .title {
-      margin-top: 10%;
-      width: 80%;
-    }
-
-    .club-title {
-      width: 100%;
-      display: flex;
-      text-align: center;
-      justify-content: center;
-      align-items: center;
-      height: 100px;
-    }
-
-    .club-title h2 {
-      margin: 0;
-    }
-
-    .datos-club {
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .datos {
-      gap: 0.2em;
-    }
-
-    .dato {
-      height: 200px;
-    }
-
-    .info-plantilla {
-      justify-content: center;
-      align-items: center;
-      width: 100%;
-      margin-left: 80%;
-    }
-
-    .btnPlantilla {
-      width: 200px;
-    }
-
-    .volver {
-      width: 60%;
-    }
-
+  .club-main h2 {
+    font-size: 1.5rem;
   }
 
-  @media(max-width: 600px) {
-
-    .title {
-      width: 90%;
-    }
-
-    .club-title h2 {
-      font-size: 2.5em;
-    }
-
-    .lista-club {
-      width: 130px;
-    }
-
-    .lista-club img {
-      width: 120px;
-    }
-
-    .datos {
-      grid-template-columns: 1fr;
-    }
-  
-    .dato {
-      width: 100%;
-    }
-
-    .info-plantilla {
-      width: 100%;
-      margin: 20px auto;
-      text-align: center;
-    }
-
-    .volver {
-      width: 80%;
-    }
-  }
+}

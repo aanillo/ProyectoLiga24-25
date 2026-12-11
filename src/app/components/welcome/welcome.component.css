@@ -100,11 +100,12 @@
 @media (max-width: 600px) {
 
     .welcome {
-        width: 90%;
+        width: 100%;
         display: flex;
         flex-direction: column;
         margin: 0 auto;
         overflow: hidden;
+        margin-left: -10%;
     }
 
     .escudos1,
